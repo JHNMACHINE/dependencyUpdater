@@ -1,0 +1,9 @@
+[
+  {
+    "projectName": "AP1",
+    "bitbucketProjectKey": "APP",
+    "bitbucketRepoSlug": "AP1-IT_JAVAWEB",
+    "bitbucketFilePath": "EP1-APP-MVN",
+    "bitbucketBranch": "uat"
+  }
+]

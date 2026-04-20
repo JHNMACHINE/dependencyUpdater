@@ -1,0 +1,18 @@
+[
+  {
+    "libraryName": "ap1-app-client",
+    "bitbucketBranch": "develop",
+    "bitbucketRepoSlug": "APP-EP1-CLIENT-IT_JAVAWEB",
+    "bitbucketProjectKey": "APP",
+    "jenkinsControllerName": "jenkins-controller.devops.internal.example.it",
+    "dependencies": []
+  },
+  {
+    "libraryName": "ap2-app-client",
+    "bitbucketBranch": "develop",
+    "bitbucketRepoSlug": "APP-EP1-CLIENT-IT_JAVAWEB",
+    "bitbucketProjectKey": "APP",
+    "jenkinsControllerName": "jenkins-controller.devops.internal.example.it",
+    "dependencies": ["ap1-app-client"]
+  }
+]
